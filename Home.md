@@ -4,7 +4,7 @@ This module was originally created to be a hot-fix for some Remaster Alchemist f
 
 When the PF2e 7.x version is released it will implement Quick Alchemy features, but this module still offers some automation features that I will keep. And possibly add more upon suggestions / feedback. 
 
-This module implements the following feature sets:
+This module implements the following tools:
 
 * [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
 
@@ -14,4 +14,4 @@ This module implements the following feature sets:
 
 * [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) - Will monitor when alchemist levels up, and add higher level versions of known formulas. For example if character knows Elixir of Life (Minor), when you reach level 5 it adds Elixir of Life (Lesser) formula.
 
-* Formula Search - Adds a search bar to the crafting tab for formulas to filter formulas. 
+* [Formula Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Formula-Search) - Adds a search bar to the crafting tab for formulas to filter formulas. 
