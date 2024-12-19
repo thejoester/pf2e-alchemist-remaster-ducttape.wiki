@@ -6,7 +6,7 @@ When the PF2e 7.x version is released it will implement Quick Alchemy features, 
 
 This module implements the following feature sets:
 
-* Quick Alchemy - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
+* [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
 
 * Powerful Alchemy - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
 
