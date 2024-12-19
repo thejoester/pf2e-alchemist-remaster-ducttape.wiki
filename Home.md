@@ -12,6 +12,6 @@ This module implements the following feature sets:
 
 * [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) - Will monitor game world time, when 10 minutes or more pass will prompt in chat to "find" versatile vials and add to inventory. Supports Alchemical Expertise feat. 
 
-* Level Up - Will monitor when alchemist levels up, and add higher level versions of known formulas. For example if character knows Elixir of Life (Minor), when you reach level 5 it adds Elixir of Life (Lesser) formula.
+* [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) - Will monitor when alchemist levels up, and add higher level versions of known formulas. For example if character knows Elixir of Life (Minor), when you reach level 5 it adds Elixir of Life (Lesser) formula.
 
 * Formula Search - Adds a search bar to the crafting tab for formulas to filter formulas. 
