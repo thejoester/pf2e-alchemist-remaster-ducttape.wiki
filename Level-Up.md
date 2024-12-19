@@ -6,4 +6,8 @@ Depending on which option you choose in the [settings](https://github.com/thejoe
 
 ![image](https://github.com/user-attachments/assets/95d61681-c624-4279-a786-ed0416359697)
 
+It will also put a message in the chat. 
+
+![image](https://github.com/user-attachments/assets/4d8f9400-59e1-4bc9-85d3-826d877554ab)
+
 If you learn a higher level formula, it will also add the lower level versions on level up. 
