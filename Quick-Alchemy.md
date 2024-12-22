@@ -1,6 +1,6 @@
 # Quick Alchemy
 
-### ## ### How to use
+## How to use
 The **Quick Alchemy** macro is located in the Aclhemist Duct Tape compendium, or you can use the command `qaCraftAttack();`
 
 
