@@ -1,5 +1,7 @@
 # Powerful Alchemy
 
+*Characters with Alchemist Dedication do not qualify for this feature
+
 The Powerful Alchemy tool will detect when you create an item with Quick Alchemy and update the item description to set the save DC to the Alchemist Class DC (if applicable), and will put a notice in the chat. 
 
 Example before crafting:
