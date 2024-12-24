@@ -14,6 +14,7 @@ If you do not have any Versatile Vials, it will prompt you to create one.
 ![image](https://github.com/user-attachments/assets/e3fd0ae7-6181-4dd5-a309-e69c0d90587f)
 
 Once it loads you will be able to choose which type of item you want to craft. 
+
 *Characters with Alchemist dedication will not see the versatile vial options
 
 ![image](https://github.com/user-attachments/assets/153c57de-b9fd-4eb2-b575-d52fbadbebb2)
