@@ -23,6 +23,10 @@ When crafting a weapon you have the choice to Craft and Attack, or Craft Only.
 
 ![image](https://github.com/user-attachments/assets/4f7854bd-04ce-4418-803a-11e5352975d1)
 
+**Bomber Research field:** If you are creating a Quick Vial it will prompt for damage type.
+
+![image](https://github.com/user-attachments/assets/3d56c2af-5309-40b0-abb1-791e31065649)
+
 If you choose Craft and Attack, first make sure your token is selected and target another token, then click Craft and attack and it will open the "Roll Action Macro" that lets you roll the attack.
 
 ![image](https://github.com/user-attachments/assets/94436bb0-a315-4a52-88f1-537b429484a2)
