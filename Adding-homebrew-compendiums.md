@@ -1,0 +1,1 @@
+# How to add homebrew compendiums for formulas to be added upon level up.
