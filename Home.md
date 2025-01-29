@@ -1,10 +1,60 @@
-Welcome to the PF2e Alchemist Remaster Duct tape wiki!
+# Welcome to the PF2e Alchemist Remaster Duct tape wiki!
 
-This module was originally created to be a hot-fix for some Remaster Alchemist functionality, mainly Quick Alchemy (using versatile vials to craft infused alchemical items rather than reagents), in Foundry until the official update is released. It has grown from suggestions of the community and now it has more features. 
+> [!IMPORTANT]
+> PF2e system has been updated with the Player Core 2 Alchemist features. This module still functions and provides added functionality and quality of life features aimed to streamline playing Alchemist.
 
-When the PF2e 7.x version is released it will implement Quick Alchemy features, but this module still offers some automation features that I will keep. And possibly add more upon suggestions / feedback. 
+This module was originally created to be a hot-fix for some Remaster Alchemist functionality, mainly Quick Alchemy (using versatile vials to craft infused alchemical items rather than reagents), in Foundry until the official update was released. It has grown from suggestions of the community and now it has more features. 
 
-This module implements the following tools:
+## Supported Features
+
+The following Alchemist features are covered by this module:
+
+### [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy)
+A Macro is included in the Module compendium that will walk player through crafting items using Quick Alchemy.
+
+### Versatile Vials
+Support for finding versatile vials while exploring, will detect in game time changes and prompt in chat to add vials.
+
+### Quick Vials
+Part of the Quick Alchemy feature, this module assists with crafting Quick Vial bombs. 
+
+### Research fields
+The module has support for the following Research Field features: 
+* [Bomber](https://2e.aonprd.com/ResearchFields.aspx?ID=5)
+  * 🔴 **Field Benefit** - not needed
+  * 🟢 **Field Vial feature** - will prompt for damage type when crafting quick vial
+  * 🔴 **Field Discovery** - not needed
+  * 🟢 **Advanced Vials** - will prompt for special material when crafting a quick vial
+  * 🔴 **Greater Field Discovery** - not needed
+* [Chirurgeon](https://2e.aonprd.com/ResearchFields.aspx?ID=6)
+  * 🔴 **Field Benefit** - not needed
+  * 🔴 **Field Discovery** - not needed
+  * 🟢 **Field Vial feature** - will prompt to craft healing vial when crafting quick vial
+  * 🟡 **Advanced Vials** - Not yet implemented
+  * 🟡 **Greater Field Discovery** - Not yet implemented
+* [Toxicologist](https://2e.aonprd.com/ResearchFields.aspx?ID=8)
+  * 🟢 **Field Benefit** - Will be prompted to create and apply injury poison, then which weapon to apply to, and then to attack
+  * 🔴 **Field Discovery** - not needed
+  * 🟢 **Field Vial feature** - Will check target resitance, immunity, and weakness to determine best damage type and apply it, defaults to poison
+  * 🟢 **Advanced Vials** - Adds persistent damage to vial
+  * 🔴 **Greater Field Discovery** - Not needed
+* [Mutagenist](https://2e.aonprd.com/ResearchFields.aspx?ID=7)
+  * 🟡 **Field Benefit** - Not yet implemented
+  * 🔴 **Field Discovery** - not needed
+  * 🟡 **Field Vial feature** - Not yet implemented
+  * 🟡 **Advanced Vials** - Not yet implemented
+  * 🟡 **Greater Field Discovery** - Not yet implemented
+
+### Powerful Alchemy
+The Module will replace DC in description to Alchemist DC
+
+### Double Brew
+Quick Alchemy macro will prompt to make an additional item using Double Brew.
+
+
+***
+
+This module implements features using the following "sub-modules":
 
 * [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
 
