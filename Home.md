@@ -39,10 +39,10 @@ The module has support for the following Research Field features:
   * 🟢 **Advanced Vials** - Adds persistent damage to vial
   * 🔴 **Greater Field Discovery** - Not needed
 * [Mutagenist](https://2e.aonprd.com/ResearchFields.aspx?ID=7)
-  * 🟡 **Field Benefit** - Not yet implemented
-  * 🔴 **Field Discovery** - not needed
-  * 🟡 **Field Vial feature** - Not yet implemented
-  * 🟡 **Advanced Vials** - Not yet implemented
+  * 🔴 **Field Benefit** - Handled by the system
+  * 🔴 **Field Discovery** - Not needed
+  * 🔴 **Field Vial feature** - Not yet implemented
+  * 🟡 **Advanced Vials** - Working on it
   * 🟡 **Greater Field Discovery** - Not yet implemented
 
 ### Powerful Alchemy
