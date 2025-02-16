@@ -41,8 +41,8 @@ The module has support for the following Research Field features:
 * [Mutagenist](https://2e.aonprd.com/ResearchFields.aspx?ID=7)
   * 🔴 **Field Benefit** - Handled by the system
   * 🔴 **Field Discovery** - Not needed
-  * 🔴 **Field Vial feature** - Not yet implemented
-  * 🟡 **Advanced Vials** - Working on it
+  * 🟢 **Field Vial feature** - Handled by the system
+  * 🟡 **Advanced Vials** - Implemented
   * 🟡 **Greater Field Discovery** - Not yet implemented
 
 ### Powerful Alchemy
