@@ -9,13 +9,20 @@ This module was originally created to be a hot-fix for some Remaster Alchemist f
 
 ## Supported Features
 
-The following Alchemist features are covered by this module:
+This module implements features using the following "sub-modules":
 
-### [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy)
-A Macro is included in the Module compendium that will walk player through crafting items using Quick Alchemy.
+* [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
 
-### Versatile Vials
-Support for finding versatile vials while exploring, will detect in game time changes and prompt in chat to add vials.
+* [Alchemist Feats](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy)
+  * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
+  * [**Double Brew**](https://2e.aonprd.com/Classes.aspx?ID=56) - Quick Alchemy macro will prompt to make an additional item using Double Brew.
+  * [**Debilitating Bomb**](https://2e.aonprd.com/Feats.aspx?ID=5778) -  Will monitor crafted infused items, and if relevant will update the item description to include debilitating bomb description and saving throw link. 
+
+* [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) - Will monitor game world time, when 10 minutes or more pass will prompt in chat to "find" versatile vials and add to inventory. Supports Alchemical Expertise feat. 
+
+* [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) - Will monitor when alchemist levels up, and add higher level versions of known formulas. For example if character knows Elixir of Life (Minor), when you reach level 5 it adds Elixir of Life (Lesser) formula.
+
+* [Formula Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Formula-Search) - Adds a search bar to the crafting tab for formulas to filter formulas. 
 
 ### Quick Vials / Field Vials
 Part of the Quick Alchemy feature, this module assists with crafting Quick Vial bombs and Field Vials from research fields. 
@@ -49,17 +56,3 @@ The module has support for the following Research Field features:
 
 ***
 
-This module implements features using the following "sub-modules":
-
-* [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
-
-* [Alchemist Feats](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy)
-  * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
-  * [**Double Brew**](https://2e.aonprd.com/Classes.aspx?ID=56) - Quick Alchemy macro will prompt to make an additional item using Double Brew.
-  * [**Debilitating **Bomb](https://2e.aonprd.com/Feats.aspx?ID=5778) -  Will monitor crafted infused items, and if relevant will update the item description to include debilitating bomb description and saving throw link. 
-
-* [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) - Will monitor game world time, when 10 minutes or more pass will prompt in chat to "find" versatile vials and add to inventory. Supports Alchemical Expertise feat. 
-
-* [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) - Will monitor when alchemist levels up, and add higher level versions of known formulas. For example if character knows Elixir of Life (Minor), when you reach level 5 it adds Elixir of Life (Lesser) formula.
-
-* [Formula Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Formula-Search) - Adds a search bar to the crafting tab for formulas to filter formulas. 
