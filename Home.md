@@ -5,6 +5,8 @@
 
 This module was originally created to be a hot-fix for some Remaster Alchemist functionality, mainly Quick Alchemy (using versatile vials to craft infused alchemical items rather than reagents), in Foundry until the official update was released. It has grown from suggestions of the community and now it has more features. 
 
+[Explaining Quick Alchemy, Versatile Vials,-Quick Vials, Field Vials, etc.](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Explaining-Quick-Alchemy,-Versatile-Vials,-%22Quick-Vials%22,-%22Field-Vials%22-etc)
+
 ## Supported Features
 
 The following Alchemist features are covered by this module:
