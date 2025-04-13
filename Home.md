@@ -60,7 +60,9 @@ This module implements features using the following "sub-modules":
 
 * [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) - Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat. 
 
-* [Powerful Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy) - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
+* [Alchemist Feats](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy)
+  * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
+  * [**Debilitating **Bomb](https://2e.aonprd.com/Feats.aspx?ID=5778) -  Will monitor crafted infused items, and if relevant will update the item description to include debilitating bomb description and saving throw link. 
 
 * [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) - Will monitor game world time, when 10 minutes or more pass will prompt in chat to "find" versatile vials and add to inventory. Supports Alchemical Expertise feat. 
 
