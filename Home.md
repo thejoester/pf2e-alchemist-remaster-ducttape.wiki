@@ -17,8 +17,8 @@ A Macro is included in the Module compendium that will walk player through craft
 ### Versatile Vials
 Support for finding versatile vials while exploring, will detect in game time changes and prompt in chat to add vials.
 
-### Quick Vials
-Part of the Quick Alchemy feature, this module assists with crafting Quick Vial bombs. 
+### Quick Vials / Field Vials
+Part of the Quick Alchemy feature, this module assists with crafting Quick Vial bombs and Field Vials from research fields. 
 
 ### Research fields
 The module has support for the following Research Field features: 
@@ -47,13 +47,6 @@ The module has support for the following Research Field features:
   * 🟡 **Advanced Vials** - Implemented
   * 🟡 **Greater Field Discovery** - Not yet implemented
 
-### Powerful Alchemy
-The Module will replace DC in description to Alchemist DC
-
-### Double Brew
-Quick Alchemy macro will prompt to make an additional item using Double Brew.
-
-
 ***
 
 This module implements features using the following "sub-modules":
@@ -62,6 +55,7 @@ This module implements features using the following "sub-modules":
 
 * [Alchemist Feats](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy)
   * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) - Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat. 
+  * [**Double Brew**](https://2e.aonprd.com/Classes.aspx?ID=56) - Quick Alchemy macro will prompt to make an additional item using Double Brew.
   * [**Debilitating **Bomb](https://2e.aonprd.com/Feats.aspx?ID=5778) -  Will monitor crafted infused items, and if relevant will update the item description to include debilitating bomb description and saving throw link. 
 
 * [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) - Will monitor game world time, when 10 minutes or more pass will prompt in chat to "find" versatile vials and add to inventory. Supports Alchemical Expertise feat. 
