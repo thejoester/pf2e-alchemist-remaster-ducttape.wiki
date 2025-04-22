@@ -13,7 +13,7 @@ This module implements features using the following "sub-modules":
 
 * [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) – Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat and expanded functionality for Field Vials and Healing Bombs.
 
-* [Alchemist Feats](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Powerful-Alchemy)
+* **Alchemist Feats**
   * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) – Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat.
   * [**Double Brew**](https://2e.aonprd.com/Classes.aspx?ID=56) – Quick Alchemy macro will prompt to make an additional item using Double Brew.
   * [**Debilitating Bomb**](https://2e.aonprd.com/Feats.aspx?ID=5778) – Will monitor crafted infused items and if relevant, will update the item description to include the debilitating bomb effect and saving throw.
