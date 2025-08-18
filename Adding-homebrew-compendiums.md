@@ -1,6 +1,6 @@
-# How to add homebrew compendiums for formulas to be added upon level up.
+# How to add homebrew compendiums 
 
-You can add homebrew Item compendiums so that when the Alchemist character levels up, it will search through that compendium for higher level versions of formulas they know. 
+You can add homebrew Item compendiums so that this module will utilize these in the features of the module.
 
 In the settings, under PF2e Alchemist Remaster Duct Tape settings, click "Add Homebrew Item Compendiums"
 ![image](https://github.com/user-attachments/assets/dd250148-9bea-4c2e-b6d9-4fdd8b53f925)
