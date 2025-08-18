@@ -63,7 +63,7 @@ The module has support for the following Research Field features:
   * 🔴 **Field Discovery** – not needed
   * 🟢 **Field Vial feature** – handled by the system
   * 🟢 **Advanced Vials** – implemented
-  * 🟡 **Greater Field Discovery** – not yet implemented
+  * 🔴 **Greater Field Discovery** – not needed
 
 ***
 
