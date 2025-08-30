@@ -52,7 +52,7 @@ The module has support for the following Research Field features:
   * 🟢 **Greater Field Discovery** – Not yet implemented (max healing via Greater FD is supported only in Healing Bombs)
 
 * [Toxicologist](https://2e.aonprd.com/ResearchFields.aspx?ID=8)
-  * 🟢 **Field Benefit** – prompts to create/apply injury poison and select weapon
+  * 🟢 **Field Benefit** – prompts to create/apply injury poison Quick Vial and select weapon
   * 🔴 **Field Discovery** – not needed
   * 🟢 **Field Vial feature** – checks target resistance/immunity/weakness and selects damage type, defaults to poison
   * 🟢 **Advanced Vials** – adds persistent damage
