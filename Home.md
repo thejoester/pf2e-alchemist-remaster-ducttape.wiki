@@ -14,11 +14,13 @@ This module implements features using the following "sub-modules":
 * [Quick Alchemy](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Quick-Alchemy) – Macro tool to craft infused alchemical items using versatile vials. Support for Double Brew feat and expanded functionality for Field Vials and Healing Bombs.
 
 * **Alchemist Feats**
-  * [**Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) – Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat.
-  * [**Double Brew**](https://2e.aonprd.com/Classes.aspx?ID=56) – Quick Alchemy macro will prompt to make an additional item using Double Brew.
-  * [**Debilitating Bomb**](https://2e.aonprd.com/Feats.aspx?ID=5778) – Will monitor crafted infused items and if relevant, will update the item description to include the debilitating bomb effect and saving throw.
+  * [Powerful Alchemy**](https://2e.aonprd.com/Classes.aspx?ID=56) – Will monitor crafted infused items, and if relevant will update the item description, including inline checks to use the Alchemist Class DC for saves if the character has the Powerful Alchemy feat.
+  * [Double Brew](https://2e.aonprd.com/Classes.aspx?ID=56) – Quick Alchemy macro will prompt to make an additional item using Double Brew.
   * [Healing Bombs](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Healing-Bombs) – Healing bombs are now fully supported. When using a Quick Vial for a healing item, the module creates a ranged Strike with proper tags (Alchemical, Consumable, Healing, Splash). Includes support for Greater Field Discovery: Chirurgeon (Automatically applies maximum healing). Splash Healing support.
-
+  * [Munition Machinist Feat](https://2e.aonprd.com/Feats.aspx?ID=3172) (Gunslinger)
+  * [Firework Technician Dedication](https://2e.aonprd.com/Archetypes.aspx?ID=119) - Note: Currently no way to limit crafting to 'firework' items, so will show all formulas.
+  * [Wandering Chef Dedication](https://2e.aonprd.com/Feats.aspx?ID=7053) - When running Quick Alchemy macro will just open dialog to select food to create from formulas.
+  * [Unstable Concoction](https://2e.aonprd.com/Feats.aspx?ID=5790) - When running Quick Alchemy macro, will prompt to make unstable concoction. 
 * [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) – Will monitor game world time. When 10 minutes or more pass, it will prompt in chat to "find" versatile vials and add them to inventory. Supports Alchemical Expertise feat.
 
 * [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) – Monitors when an Alchemist levels up, and adds higher-level versions of known formulas. For example, if a character knows Elixir of Life (Minor), when they reach level 5 it adds Elixir of Life (Lesser) formula.
