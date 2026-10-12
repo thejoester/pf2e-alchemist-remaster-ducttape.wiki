@@ -63,7 +63,7 @@ The module has support for the following Research Field features:
 * [Mutagenist](https://2e.aonprd.com/ResearchFields.aspx?ID=7)
   * 🟢 **Field Benefit** – `Mutagenist field vial` macro in compendium
   * 🔴 **Field Discovery** – not needed
-  * 🟢 **Field Vial feature** – handled by the system
+  * 🟢 **Field Vial feature** – handled by the system by toggling off penalties on roll window (see #94)
   * 🟢 **Advanced Vials** – implemented
   * 🔴 **Greater Field Discovery** – not needed
 
