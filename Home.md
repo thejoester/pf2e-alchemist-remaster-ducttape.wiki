@@ -21,6 +21,7 @@ This module implements features using the following "sub-modules":
   * [Firework Technician Dedication](https://2e.aonprd.com/Archetypes.aspx?ID=119) - Note: Currently no way to limit crafting to 'firework' items, so will show all formulas.
   * [Wandering Chef Dedication](https://2e.aonprd.com/Feats.aspx?ID=7053) - When running Quick Alchemy macro will just open dialog to select food to create from formulas.
   * [Unstable Concoction](https://2e.aonprd.com/Feats.aspx?ID=5790) - When running Quick Alchemy macro, will prompt to make unstable concoction. 
+  * [Improbable Elixirs](https://2e.aonprd.com/Feats.aspx?ID=5800) - When crafting magical consumables will remove magical trait, and add Elixir. When made with Quick Alchemy, makes it infused.
 * [Vial Search](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Vial-Search) – Will monitor game world time. When 10 minutes or more pass, it will prompt in chat to "find" versatile vials and add them to inventory. Supports Alchemical Expertise feat.
 
 * [Level Up](https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Level-Up) – Monitors when an Alchemist levels up, and adds higher-level versions of known formulas. For example, if a character knows Elixir of Life (Minor), when they reach level 5 it adds Elixir of Life (Lesser) formula.
